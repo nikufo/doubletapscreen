@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DoubleTapper</string>
+    <string name="accessibility_service_description">This service is used to lock the screen when you request it.</string>
+    <string name="enable_service">Enable Accessibility Service</string>
+    <string name="tap_to_lock">Tap to Lock Screen</string>
+    <string name="service_enabled_status">Service Status: Unknown</string>
+</resources>
